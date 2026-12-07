@@ -1,0 +1,1 @@
+Reuses existing EcoTag on shared hotel detail and list cards; existing rail/grid tag unchanged. Duplicate plain climate impact tags suppressed on detail/list. No API or booking changes. Flutter build and device tests not run (SDK unavailable).

@@ -1,0 +1,3 @@
+# Hotel detail update
+Base: LMD_Flutter_Improved_Final.zip. Changed lib/screens/hotel.dart and hotel_sub.dart only. Existing API calls and booking routes retained. Green review scores, horizontal review preview, larger gallery and room image, compact amenity icons, date/guest selectors, clearer rate layout and no unconditional all-in claim. Existing sections retained. No sample property data added.
+Validation: Flutter/Dart SDK unavailable; run flutter pub get, flutter analyze, flutter test, and staging Android build. Check supplier review metadata, policy codes, coordinates and actual tax totals against live responses; this UI change does not repair supplier data. Verify all screen sizes, room booking and gallery. Not production certified.
